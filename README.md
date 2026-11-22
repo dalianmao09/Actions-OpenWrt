@@ -30,13 +30,13 @@
 
 **配置文件说明**
 
-| 配置文件          | 仓库地址                                              | 代码分支 |
-| ----------------- | ----------------------------------------------------- | -------- |
-| dlm-360t7.config  | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | 2410     |
-| dlm-tr3000.config | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | 2410     |
-| dlm-nokia.config  | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | 2410     |
-| dlm-zn.config     | https://github.com/dalianmao09/ipq6000                | ipq6000  |
-| dlm-x86.config    | https://github.com/immortalwrt/immortalwrt.git        | 24.10    |
-| h-360t7.config    | https://github.com/hanwckf/immortalwrt-mt798x.git     | 21.02    |
-| iwrt-*            | https://github.com/immortalwrt/immortalwrt.git        | *        |
-| lean-*            | https://github.com/coolsnowwolf/lede                  | *        |
+| 配置文件          | 仓库地址                                              | 代码分支          |
+| ----------------- | ----------------------------------------------------- | ----------------- |
+| dlm-360t7.config  | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | openwrt-24.10-6.6 |
+| dlm-tr3000.config | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | openwrt-24.10-6.6 |
+| dlm-nokia.config  | https://github.com/padavanonly/immortalwrt-mt798x-6.6 | openwrt-24.10-6.6 |
+| dlm-zn.config     | https://github.com/dalianmao09/ipq6000                | ipq6000           |
+| dlm-x86.config    | https://github.com/immortalwrt/immortalwrt.git        | 24.10             |
+| h-360t7.config    | https://github.com/hanwckf/immortalwrt-mt798x.git     | 21.02             |
+| iwrt-*            | https://github.com/immortalwrt/immortalwrt.git        | *                 |
+| lean-*            | https://github.com/coolsnowwolf/lede                  | *                 |

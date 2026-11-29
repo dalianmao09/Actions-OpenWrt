@@ -17,11 +17,19 @@ on:
       clean:
         description: 'Disk Clean'
         required: false
+        type: choice
         default: 'false'
+        options:
+          - 'true'
+          - 'false'
       repoUrl:
         description: 'Repo URL to Build'
         required: true
+        type: choice
         default: 'https://github.com/padavanonly/immortalwrt-mt798x-6.6'
+        options:
+          - https://github.com/padavanonly/immortalwrt-mt798x-6.6
+          - https://github.com/dalianmao09/immortalwrt-mt798x-6.6
       branch:
         description: 'Branch to Build'
         required: true

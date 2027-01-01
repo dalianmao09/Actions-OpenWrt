@@ -11,6 +11,14 @@
   `repoURL`: https://github.com/dalianmao09/ipq6000
   编译工作流：`Super-Builder`
 
+- `new-zn`
+  
+  `repoURL`:https://github.com/laipeng668/LibWrt.git 或者 https://github.com/LiBwrt/LibWrt
+
+  `branch`:`25.12-nss`
+  
+  编译工作流：`New-ZN-Build`
+  
 - `360T7`
   `repoURL`: https://github.com/hanwckf/immortalwrt-mt798x.git
   编译工作流：`Build-360T7`

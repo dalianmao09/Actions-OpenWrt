@@ -42,7 +42,7 @@ on:
         default: 'new-zn'
         options:
           - new-zn
-          - zn-m2
+          - new-m2
 
 env:
   REPO_BRANCH: master
